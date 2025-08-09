@@ -1,29 +1,26 @@
 {
   "expo": {
-    "name": "vigesimoSextoTabuadaApp",
-    "slug": "vigesimoSextoTabuadaApp",
-    "version": "1.0.0",
-    "orientation": "portrait",
+    "name": "Desafio Tabuada",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "slug": "desafio-tabuada",
+    "version": "1.0.0",
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/splash.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#03989e"
     },
     "ios": {
-      "supportsTablet": true
+      "bundleIdentifier": "com.devup.desafiotabuadammcen",
+      "buildNumber": "1.0.0"
     },
     "android": {
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true
+      "package": "com.devup.desafiotabuadammcen",
+      "versionCode": 1
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
+    "extra": {
+      "eas": {
+        "projectId": "181468c2-4616-437a-8365-beab91720fd1"
+      }
     }
   }
 }
